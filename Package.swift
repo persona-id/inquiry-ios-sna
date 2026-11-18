@@ -13,8 +13,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "PersonaSna",
-      url: "https://storage.googleapis.com/sdk.withpersona.com/ios/v2/releases/4.0.2-beta.1/PersonaSna.xcframework.zip",
-      checksum: "d07e22dd461d660b5c767a572668e8883ec8a437795b7bad12603c91b23c03b1"
+      url: "https://storage.googleapis.com/sdk.withpersona.com/ios/v2/releases/4.0.2-beta.2/PersonaSna.xcframework.zip",
+      checksum: "17ff327e7cc7cbdb0bc97e7d3c6ad2371500fa5b37428885b7bf61a5ff7a3e15"
     )
   ]
 )
