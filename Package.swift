@@ -13,7 +13,7 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "PersonaSna",
-      url: "https://github.com/persona-id/inquiry-ios-sna/releases/download/4.0.3-RC/PersonaSna.xcframework.zip",
+      url: "https://github.com/persona-id/inquiry-ios-sna/releases/download/4.0.3/PersonaSna.xcframework.zip",
       checksum: "a67cb3e9c85d847b1bedcb9868865d07b8ee9a9e6390435ba079b56c3139ae9c"
     )
   ]
